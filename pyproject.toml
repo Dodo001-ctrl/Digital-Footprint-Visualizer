@@ -1,0 +1,16 @@
+[project]
+name = "digital-footprint-visualizer"
+version = "1.1.0"
+description = "A consent-based OSINT CLI for checking selected public digital-footprint signals."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sharanga Gogoi" }]
+dependencies = [
+  "requests>=2.31.0,<3.0.0",
+  "matplotlib>=3.8.0,<4.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
